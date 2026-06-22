@@ -8,4 +8,4 @@ export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON)
 
 // ── n8n Semantic Search Webhook ──────────────────────────────────────
 // Replace with your actual n8n webhook URL
-export const SEMANTIC_SEARCH_WEBHOOK = 'https://raghu1106.app.n8n.cloud/webhook-test/semantic-search'
+export const SEMANTIC_SEARCH_WEBHOOK = 'https://raghu1811.app.n8n.cloud/webhook-test/semantic-search'
