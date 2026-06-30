@@ -82,3 +82,15 @@ export interface DashboardStats {
   negative_pct: number
   critical_issues: number
 }
+
+export interface ExclusiveReportData {
+  executive_summary: string
+  health_assessment: string
+  customer_sentiment: string
+  key_strengths: string[]
+  major_customer_pain_points: string[]
+  business_risks: string[]
+  recommended_actions: string[]
+  conclusion: string
+  generated_at?: string
+}

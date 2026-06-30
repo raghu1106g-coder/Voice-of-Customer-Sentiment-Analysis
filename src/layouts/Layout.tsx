@@ -1,6 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom'
 import {
-  LayoutDashboard, Package, Search, Brain, AlertTriangle, Zap
+  LayoutDashboard, Package, Search, Brain, AlertTriangle, FileText, Sparkles, Zap
 } from 'lucide-react'
 import clsx from 'clsx'
 
@@ -9,6 +9,8 @@ const NAV = [
   { to: '/products', icon: Package,         label: 'Products'      },
   { to: '/search',   icon: Search,          label: 'Semantic Search'},
   { to: '/analysis', icon: Brain,           label: 'Sentiment'     },
+  { to: '/report',   icon: FileText,        label: 'Exclusive Report' },
+  { to: '/review-intelligence', icon: Sparkles, label: 'Review Intelligence' },
   { to: '/issues',   icon: AlertTriangle,   label: 'Issues'        },
 ]
 
